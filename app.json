@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "Mobile-Project",
+    "slug": "Mobile-Project",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.salihyazar.Mobile-Project",
+      "infoPlist": {
+        "CFBundleDisplayName": "Zorza"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F2EEE6",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "llama.rn",
+      "expo-router",
+      "expo-sqlite",
+      "expo-sharing",
+      [
+        "expo-calendar",
+        {
+          "calendarPermission": "Zorza reads your calendar and adds events when you ask. Your data never leaves the device."
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 120,
+          "resizeMode": "contain",
+          "backgroundColor": "#F2EEE6",
+          "dark": {
+            "image": "./assets/splash-icon.png",
+            "backgroundColor": "#0F0E0D"
+          }
+        }
+      ],
+      "expo-localization",
+      "expo-font"
+    ],
+    "scheme": "offlineassistant"
+  }
+}
